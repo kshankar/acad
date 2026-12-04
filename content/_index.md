@@ -75,12 +75,12 @@ sections:
       text: |-
         Copyright works notified to the Copyright Controller of Malaysia (MyIPO) under the Copyright Act 1987, owned by Universiti Sains Malaysia.
 
-        - **2026** — *A Lightweight DNS-Based Cybersecurity Framework for SMEs* (FalconSight), CRLY2026P02818
-        - **2025** — *Cybersecurity Training and Capacity Building Framework*, CRLY2025P04508
-        - **2025** — *Vulnerability Assessment and Penetration Testing Framework*, CRLY2025P03784
-        - **2025** — *Cyber Deception Device for Legacy Hardware*, CRLY2025P01051
-        - **2025** — *Malaysian SMEs Cybersecurity Readiness Survey*, CRLY2025P01050
-        - **2023** — OwlSight, CRLY2023P03666
+        - **2026** — *A Lightweight DNS-Based Cybersecurity Framework for SMEs* (FalconSight)
+        - **2025** — *Cybersecurity Training and Capacity Building Framework*
+        - **2025** — *Vulnerability Assessment and Penetration Testing Framework*
+        - **2025** — *Cyber Deception Device for Legacy Hardware*
+        - **2025** — *Malaysian SMEs Cybersecurity Readiness Survey*
+        - **2023** — OwlSight
 
         Further patent and utility-innovation protection arising from the continuing development of OwlSight is being pursued.
     design:
