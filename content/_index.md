@@ -67,18 +67,27 @@ sections:
     content:
       title: Accomplishments
       username: me
-  - block: collection
-    id: events
+  - block: markdown
+    id: ip
     content:
-      title: Upcoming Talks & Events
-      filters:
-        folders:
-          - events
-      count: 0
-      order: asc
+      title: Intellectual Property
+      subtitle: ''
+      text: |-
+        Copyright works notified to the Copyright Controller of Malaysia (MyIPO) under the Copyright Act 1987, owned by Universiti Sains Malaysia.
+
+        - **2026** — *A Lightweight DNS-Based Cybersecurity Framework for SMEs* (FalconSight), CRLY2026P02818
+        - **2025** — *Cybersecurity Training and Capacity Building Framework*, CRLY2025P04508
+        - **2025** — *Vulnerability Assessment and Penetration Testing Framework*, CRLY2025P03784
+        - **2025** — *Cyber Deception Device for Legacy Hardware*, CRLY2025P01051
+        - **2025** — *Malaysian SMEs Cybersecurity Readiness Survey*, CRLY2025P01050
+        - **2023** — OwlSight, CRLY2023P03666
+
+        Further patent and utility-innovation protection arising from the continuing development of OwlSight is being pursued.
     design:
-      view: article-grid
-      columns: 1
+      columns: '1'
+  # NOTE: the "Upcoming Talks & Events" collection (folder: events) was removed on
+  # 2026-12-04 because GISEC and SOBA are now past. When a new future event is added
+  # under content/events/, restore a `collection` block with id: events here.
   - block: collection
     id: news
     content:
@@ -116,8 +125,18 @@ sections:
       text: |-
         Selected international invited talks and keynotes. *(See [Services](/experience/#services) for a fuller list of professional service and committee roles, or [Accomplishments](#accomplishments) for awards and recognitions.)*
 
-        - **2026** — "Tracking the Unseen: Monitoring and Investigating P2P Botnets" (Workshop), [GISEC Global 2026](https://gisec.ae/agenda), Dubai Exhibition Centre, UAE
-        - **2026** — "Cybersecurity Awareness" (Ceramah Kesedaran Keselamatan Siber), Penang International Halal Expo (PIHEX) 2026, Politeknik Seberang Perai
+        - **2026** — Webinar speaker, "The Click Was Inevitable, The Breach Wasn't. Secure Your Business!", BitRanger (online, 5 November)
+        - **2026** — Trainer, Cybersecurity Awareness Workshop for Penang State Agencies, Digital Penang (12 October)
+        - **2026** — Panel Moderator, "Cybersecurity & Data Protection for Business Growth", SOBA 2026 Connect Penang, Star Media Group, Batu Kawan, Penang
+        - **2026** — "Tracking the Unseen: Monitoring and Investigating P2P Botnets" (GISEC Academy workshop) and "Think Before You Trust" (XLABS), [GISEC Global 2026](https://gisec.ae/agenda), Dubai Exhibition Centre, UAE
+        - **2026** — Keynote, "Cybersecurity in the Boardroom: What Every CEO Must Know Before the Next Attack", BitRanger x USM CYRES executive webinar (online, 1 September)
+        - **2026** — "ISIF Asia OpenSOC SEA-NREN initiative: Empowering research networks against cyber threats", APAN62 Security Working Group, Auckland, New Zealand
+        - **2026** — "Case Study: OwlSight as a Tool for Security Operations", Cybersecurity and AI for Smart Industry Symposium 2026, Penang Skills Development Centre (PSDC)
+        - **2026** — "Fikir Dahulu Sebelum Klik" (Think Before You Click), Program MADANI Kita @ PIHEX 2026: NADI x Cybersecurity (MCMC), Politeknik Seberang Perai
+        - **2026** — Keynote, "AI, Quantum and Emerging Technologies: Preparing for the Next Cybersecurity Paradigm", Phoenix Summit 2026, Dhaka, Bangladesh
+        - **2026** — OpenSOC SEA-NREN initiative, APAN61 and its Security Working Group (as co-chair), Dhaka, Bangladesh
+        - **2025** — Panellist, Human Factor in Cybersecurity, Penang Digital Economy Summit (PDES) 2025
+        - **2025** — Panellist, Anti Scam Forum: Think Before You Act, IPD Barat Daya, Queensbay Mall, Penang
         - **2025** — "Cybersecurity Concerns for Energy Domain", ERIA/ERAB Cyber and Physical System Security Workshop, Kuala Lumpur
         - **2024** — "Cybersecurity Best Practices in Academic Environment", Universitas Brawijaya (Launch of UB-CSIRT)
         - **2024** — "Building Cyber Resilience through Defending against Social Engineering Attacks", IEEE Computational Intelligence Society / Universitas Nusa Putra
