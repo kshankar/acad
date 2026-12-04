@@ -79,7 +79,7 @@ experience:
     org: BitRanger Sdn. Bhd.
     start: 2023-10-01
     summary: |
-      A USM cybersecurity spin-off translating research and innovation into operational cybersecurity capabilities, including security monitoring, vulnerability assessment, penetration testing, threat intelligence, cybersecurity consulting, and cybersecurity training. Key technology: OwlSight, an outsourced Security Operations Centre platform (Gold Medal, ITEX 2026).
+      A USM cybersecurity spin-off translating research and innovation into operational cybersecurity capabilities, including security monitoring, vulnerability assessment, penetration testing, threat intelligence, cybersecurity consulting, and cybersecurity training. Key technology: OwlSight, an outsourced Security Operations Centre platform (Gold Medal, ITEX 2026) operating at TRL 9, with BitRanger licensed by NACSA to provide Security Operations Centre services under the Cyber Security Act 2024.
   - role: Senior Lecturer
     org: National Advanced IPv6 Centre (NAv6), Universiti Sains Malaysia
     start: 2016-06-01
@@ -133,6 +133,26 @@ experience:
       * Conducting simulation and evaluation of WMNs
 
 awards:
+  - title: Digital Penang Market Access Catalyst Grant (MACG)
+    awarder: Digital Penang
+    date: "2026-02-12"
+    summary: BitRanger was one of two recipients of the MACG 2025 first cycle, receiving RM30,000 to strengthen market readiness, validate its solutions and accelerate access to growth opportunities.
+  - title: NACSA Licences (Cyber Security Act 2024)
+    awarder: National Cyber Security Agency (NACSA)
+    date: "2024-12-17"
+    summary: BitRanger licensed for managed Security Operations Centre monitoring (20320-01) and penetration testing (20314-02) under Act 854; both licences renewed in January 2026.
+  - title: MTDC Dana Uji Beli Selection
+    awarder: Malaysian Technology Development Corporation (MTDC)
+    date: "2026-01-01"
+    summary: OwlSight selected under the Dana Uji Beli programme for technology validation and operational deployment with Majlis Bandaraya Pulau Pinang (MBPP).
+  - title: DSA & NATSEC Asia 2026 National Showcase
+    awarder: Ministry of Higher Education Malaysia
+    date: "2026-01-01"
+    summary: OwlSight selected by the Ministry of Higher Education Malaysia to be demonstrated at the Universiti Sains Malaysia pavilion at Defence Services Asia (DSA) & NATSEC Asia 2026 (20-23 April, MITEC, Kuala Lumpur); received a Certificate of Appreciation.
+  - title: MySTI Recognition
+    awarder: Malaysia Science, Technology and Innovation (MySTI)
+    date: "2026-01-01"
+    summary: MySTI recognition awarded to OwlSight.
   - title: ITEX 2026 Special Award
     awarder: Japan Intellectual Property Association, International Invention, Innovation & Technology Competition 2026
     date: "2026-01-01"
