@@ -79,7 +79,7 @@ experience:
     org: BitRanger Sdn. Bhd.
     start: 2023-10-01
     summary: |
-      A USM cybersecurity spin-off translating research and innovation into operational cybersecurity capabilities, including security monitoring, vulnerability assessment, penetration testing, threat intelligence, cybersecurity consulting, and cybersecurity training. Key technology: OwlSight, an outsourced Security Operations Centre platform (Gold Medal, ITEX 2026) operating at TRL 9, with BitRanger licensed by NACSA to provide Security Operations Centre services under the Cyber Security Act 2024.
+      A USM cybersecurity spin-off translating research and innovation into operational cybersecurity capabilities, including security monitoring, vulnerability assessment, penetration testing, threat intelligence, cybersecurity consulting, and cybersecurity training. Key technology: OwlSight, an outsourced Security Operations Centre platform (Gold Award, ITEX 2026) operating at TRL 9, with BitRanger licensed by NACSA to provide Security Operations Centre services under the Cyber Security Act 2024.
   - role: Senior Lecturer
     org: National Advanced IPv6 Centre (NAv6), Universiti Sains Malaysia
     start: 2016-06-01
@@ -153,11 +153,11 @@ awards:
     awarder: Malaysia Science, Technology and Innovation (MySTI)
     date: "2026-01-01"
     summary: MySTI recognition awarded to OwlSight.
-  - title: ITEX 2026 Special Award
+  - title: ITEX 2026 JIPA Award for Best Invention in ICT
     awarder: Japan Intellectual Property Association, International Invention, Innovation & Technology Competition 2026
     date: "2026-01-01"
-    summary: Awarded for OwlSight - Outsourced Security Operation Centre for SMEs.
-  - title: ITEX 2026 Gold Medal
+    summary: Awarded the JIPA Award for Best Invention in Information and Communication Technology for OwlSight - Outsourced Security Operation Centre for SMEs.
+  - title: ITEX 2026 Gold Award
     awarder: Malaysian Invention and Design Society, International Invention, Innovation & Technology Competition 2026
     date: "2026-01-01"
     summary: Awarded for OwlSight - Outsourced Security Operation Centre for SMEs, as part of USM's innovation showcase.
