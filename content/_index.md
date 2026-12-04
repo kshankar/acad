@@ -125,8 +125,9 @@ sections:
       text: |-
         Selected international invited talks and keynotes. *(See [Services](/experience/#services) for a fuller list of professional service and committee roles, or [Accomplishments](#accomplishments) for awards and recognitions.)*
 
+        - **2026** — Trainer, [Hands-on Cybersecurity Awareness Workshop for PDC Telco](/events/pdc-telco-awareness-workshop-2026/), BitRanger (3 December)
         - **2026** — Webinar speaker, "The Click Was Inevitable, The Breach Wasn't. Secure Your Business!", BitRanger (online, 5 November)
-        - **2026** — Trainer, Cybersecurity Awareness Workshop for Penang State Agencies, Digital Penang (12 October)
+        - **2026** — Trainer, [Cybersecurity Awareness Workshop for Penang State Agencies](/events/digital-penang-awareness-workshop-2026/), Digital Penang (12 October)
         - **2026** — Panel Moderator, "Cybersecurity & Data Protection for Business Growth", SOBA 2026 Connect Penang, Star Media Group, Batu Kawan, Penang
         - **2026** — "Tracking the Unseen: Monitoring and Investigating P2P Botnets" (GISEC Academy workshop) and "Think Before You Trust" (XLABS), [GISEC Global 2026](https://gisec.ae/agenda), Dubai Exhibition Centre, UAE
         - **2026** — Keynote, "Cybersecurity in the Boardroom: What Every CEO Must Know Before the Next Attack", BitRanger x USM CYRES executive webinar (online, 1 September)
@@ -135,6 +136,7 @@ sections:
         - **2026** — "Fikir Dahulu Sebelum Klik" (Think Before You Click), Program MADANI Kita @ PIHEX 2026: NADI x Cybersecurity (MCMC), Politeknik Seberang Perai
         - **2026** — Keynote, "AI, Quantum and Emerging Technologies: Preparing for the Next Cybersecurity Paradigm", Phoenix Summit 2026, Dhaka, Bangladesh
         - **2026** — OpenSOC SEA-NREN initiative, APAN61 and its Security Working Group (as co-chair), Dhaka, Bangladesh
+        - **2025** — Trainer, [Cybersecurity Awareness Workshop 2025](/events/digital-penang-awareness-workshop-2025/), Digital Penang (26 May)
         - **2025** — Panellist, Human Factor in Cybersecurity, Penang Digital Economy Summit (PDES) 2025
         - **2025** — Panellist, Anti Scam Forum: Think Before You Act, IPD Barat Daya, Queensbay Mall, Penang
         - **2025** — "Cybersecurity Concerns for Energy Domain", ERIA/ERAB Cyber and Physical System Security Workshop, Kuala Lumpur
