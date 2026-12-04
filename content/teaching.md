@@ -2,6 +2,8 @@
 title: 'Teaching & Supervision'
 date: 2026-08-20
 type: landing
+aliases:
+  - /supervision/
 
 sections:
   - block: markdown
